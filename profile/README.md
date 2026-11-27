@@ -60,12 +60,9 @@ Courses will loosely follow this [contributor guide](https://github.com/SDEV-NAI
 - Course Dev Primary: [DVOP2110 DevOps Fundamentals](https://github.com/DVOP-NAIT/DVOP2110)
   - Github Organization: [DVOP2110 Organization](https://github.com/DVOP2110)
 - Course Dev Primary: [DVOP2120 Infrastructure As Code](https://github.com/DVOP-NAIT/DVOP2120)
-  - Github Organization:
+  - Github Organization: [DVOP2120 Organization](https://github.com/DVOP2120)
 - Course Dev Primary: [DVOP2130 Automated Software Delivery](https://github.com/DVOP-NAIT/DVOP2130-Master)
-  - Github Organization:
-
-- Course Dev Primary: [SDEV1701 - UX/UI for developers](https://github.com/SDEV-NAIT/SDEV1701)
-  - Github Organization: [NAIT-SDEV1701](https://github.com/orgs/NAIT-SDEV1701)
+  - Github Organization: [DVOP2130](https://github.com/DVOP2130)
 
 ### Term 2
 - Course Dev Primary: DVOP3210 Containers & Kubernetes
